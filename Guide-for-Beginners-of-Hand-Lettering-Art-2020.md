@@ -1,0 +1,9 @@
+# Guide for Beginners of Handwriting Art
+All you really need to get started is a few basics: paper, pencils, markers, and rulers. 
+## How is the process? How to begin with it?
+I start off each print with lots of sketches with the phrase/quote I’m focusing on. This assists me decide a superb layout for the many words while in the phrase. Following I choose a format, I draw lines/containers with rulers to keep my text straight or within selected parameters, as dictated by my First sketches. I generally sketch in pencil with a lot of erasing. When I’m proud of the lettering/illustration, I trace it in marker and increase aspects. Once the marker dries, I erase any remaining pencil traces. It doesn’t must be excellent. I do lots of cleansing up immediately after I import my drawing to my notebook.
+![Guide for Beginners of Hand lettering Art](https://img.imageupload.net/2020/07/14/3.png)
+I’m a lefty. I’m without end smearing my operate. Which can be specifically why I don’t offer originals of my perform. Work with what you have got! I scan or photograph my style and design and import it into Adobe Illustrator (often Photoshop dependant upon the circumstance but the majority of some time I use Illustrator).
+I take advantage of Illustrator to trace the look and after that include in specifics and coloration and clear-up strains. I’m not likely to do a detailed tutorial on this as it’s not a plan most individuals have, but when having serious about hand-sort passions you, place these courses on your schedule.
+
+If you would like to learn more about hand – lettering art, click here : [https://lettering.org/](https://lettering.org/)
